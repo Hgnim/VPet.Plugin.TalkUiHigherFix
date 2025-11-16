@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+	  <TargetFramework>net8.0-windows</TargetFramework>
+	  <OutputType>Library</OutputType>
+	  <UseWPF>true</UseWPF>
+	  <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+
+	  <AssemblyVersion>1.0.0.1116</AssemblyVersion>
+	  <FileVersion>1.0.0.1116</FileVersion>
+	  <VersionPrefix>1.0.0.20251116</VersionPrefix>
+	  <VersionSuffix></VersionSuffix>
+
+	  <Authors>Hgnim</Authors>
+	  <Company>$(Authors)</Company>
+	  <Owners>$(Authors)</Owners>
+	  <Product>TalkUiHigherFix</Product>
+	  <Title>"'说话UI'覆盖'状态UI'修复"桌宠插件</Title>
+	  <AssemblyTitle>$(Title)</AssemblyTitle>
+	  <Description>TalkUiHigherFix</Description>
+	  <AssemblyName>VPet.Plugin.TalkUiHigherFix</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+	  <PackageReference Include="VPet-Simulator.Core" Version="1.1.0.52" />
+	  <PackageReference Include="VPet-Simulator.Windows.Interface" Version="1.1.0.52" />
+  </ItemGroup>
+
+</Project>
